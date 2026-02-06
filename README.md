@@ -2,7 +2,7 @@
 
 A complete full-stack library management system built with React, Node.js, and MongoDB. This system allows users to browse and borrow books, manage library inventory, and handle reservations efficiently.
 
-## 🌟 Features
+##  Features
 
 ### For Members
 - User registration and authentication
@@ -27,14 +27,14 @@ A complete full-stack library management system built with React, Node.js, and M
 - Assign user roles
 - Full system control
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Node.js** (v14+)
 - **npm** or **yarn**
 - **MongoDB** (local or Atlas)
 - **Git**
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone the Repository
 ```bash
@@ -114,7 +114,7 @@ library-management-system/
 └── documentation/          # Project documentation
 ```
 
-## 🔐 Default Test Accounts
+## Default Test Accounts
 
 After setup, you can create accounts to test the system:
 
@@ -133,7 +133,7 @@ After setup, you can create accounts to test the system:
 # Register normally (default role is 'member')
 ```
 
-## 📚 API Documentation
+## API Documentation
 
 ### Authentication
 - `POST /api/auth/register` - Register new user
@@ -165,7 +165,7 @@ After setup, you can create accounts to test the system:
 
 For complete API documentation, see `documentation/PROJECT_DOCUMENTATION.md`
 
-## 🎨 Technology Stack
+## Technology Stack
 
 ### Frontend
 - **React 18** - UI framework
@@ -206,7 +206,7 @@ For complete API documentation, see `documentation/PROJECT_DOCUMENTATION.md`
 4. Manage user accounts
 5. Assign roles to users
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### MongoDB Connection Error
 - Ensure MongoDB is running
@@ -229,7 +229,7 @@ kill -9 <PID>  # Kill process
 - Login again to get a new token
 - Token expires after 7 days
 
-## 📊 Database Collections
+## Database Collections
 
 ### Users
 - Stores user accounts with encrypted passwords
@@ -247,7 +247,7 @@ kill -9 <PID>  # Kill process
 - Book reservations
 - Tracks pending, fulfilled, and cancelled reservations
 
-## 🔒 Security Features
+## Security Features
 
 - Password hashing with bcrypt
 - JWT-based authentication
@@ -255,7 +255,7 @@ kill -9 <PID>  # Kill process
 - Input validation and sanitization
 - CORS configuration
 
-## 📈 Performance Features
+##  Performance Features
 
 - Pagination for large datasets
 - Indexed database queries
@@ -263,7 +263,7 @@ kill -9 <PID>  # Kill process
 - Modular React components
 - Optimized search and filter
 
-## 🚦 Build & Deploy
+##  Build & Deploy
 
 ### Build Frontend
 ```bash
@@ -287,7 +287,7 @@ NODE_ENV=development
 - Automatically configured in vite.config.js
 - Proxy: http://localhost:5000
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these steps:
 1. Create a feature branch
@@ -296,15 +296,15 @@ Contributions are welcome! Please follow these steps:
 4. Push to the branch
 5. Create a pull request
 
-## 📝 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 📞 Support
+## Support
 
 For issues, questions, or feature requests, please open an issue in the repository.
 
-## 📚 Additional Resources
+##  Additional Resources
 
 - [Complete Documentation](./documentation/PROJECT_DOCUMENTATION.md)
 - [Express.js Docs](https://expressjs.com/)
@@ -312,7 +312,7 @@ For issues, questions, or feature requests, please open an issue in the reposito
 - [MongoDB Docs](https://docs.mongodb.com/)
 - [Mongoose Docs](https://mongoosejs.com/)
 
-## 🎯 Version
+##  Version
 
 **Current Version**: 1.0.0
 
@@ -328,4 +328,4 @@ Started: February 2025
 
 ---
 
-**Happy Learning! 📚**
+**Happy Learning! **
